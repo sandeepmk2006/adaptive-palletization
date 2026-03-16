@@ -1,0 +1,42 @@
+# Data files (large .npz recordings)
+data/**/*.npz
+data/**/*.hdf5
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Isaac Sim cache
+_isaac_sim/
+*.log
+
+# SDG output — exclude JSONs and instance-seg PNGs (large), keep rgb images
+_out_palletizing_sdg_demo/**/*.json
+_out_palletizing_sdg_demo/**/is_*.png
+_out_palletizing_sdg_demo/**/instance_segmentation*.png
+_out_palletizing_sdg_demo/**/metadata.txt
+_out_ur10_sdg_brain/**/*.json
+_out_ur10_sdg_brain/**/is_*.png
+_out_ur10_sdg_brain/**/instance_segmentation*.png
+_out_ur10_sdg_brain/**/metadata.txt
+
+# Runtime logs
+sdg_*.log
+sdg_gui*.log
+brain_*.log
